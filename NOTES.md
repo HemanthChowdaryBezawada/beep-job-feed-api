@@ -8,4 +8,4 @@
 - Added a FastAPI `GET /jobs` endpoint with `city` and `q` query parameters.
 - Added automated API tests for all jobs, city filtering, role filtering, and combined filters.
 - Reused the existing feed and search logic instead of duplicating filtering in the API.
-- Did not add a frontend or deployment because this submission follows the backend track.
+- Did not add a frontend because this submission follows the backend track.
